@@ -7,3 +7,5 @@ terceiro commit seguido.
 primeiro commit login.
 segundo commit login.
 terceiro commit login.
+
+primeiro commit cadastro.
